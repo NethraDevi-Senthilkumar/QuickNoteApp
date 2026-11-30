@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quick Note Application</title>
+</head>
+<body>
+
+    <h1>Welcome to Quick Note Application!</h1>
+
+    <h2>Hello, {{ session.username }}!</h2>
+
+    <a href="/logout">Logout</a>
+
+    <hr>
+
+    <h2>Write Your Note</h2>
+
+    <textarea id="note"
+        placeholder="Write your note here..."
+        rows="5"
+        cols="40"></textarea>
+
+    <br><br>
+
+    <button onclick="saveNote()">Save Note</button>
+
+    <hr>
+
+    <h2>My Saved Notes</h2>
+
+    <div id="notes"></div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
